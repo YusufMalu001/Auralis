@@ -1,4 +1,4 @@
-# MediScan AI: Next-Gen Enterprise Healthcare Platform
+# Auralis : Next-Gen Enterprise Healthcare Platform
 
 MediScan AI is a comprehensive, AI-powered healthcare ecosystem designed to seamlessly bridge the gap between patient diagnostics and enterprise clinic operations. Originally built as an intelligent medical report analyzer, MediScan has evolved into a fully scalable B2B healthcare product featuring **Sofia Voice AI** and the **Sofia Enterprise Module**.
 
